@@ -23,7 +23,16 @@
                             "title": "None",
                             "properties": {
                                 "type": {
-                                    "const": "NONE"
+                                    "enum": ["NONE", ""],
+                                    "default": "NONE",
+                                    "$comment": "\"\" is the None value stored by schemas before 1.2.3: accepted so existing configurations stay valid. Hidden from the form.",
+                                    "gioConfig": {
+                                        "displayIf": {
+                                            "$eq": {
+                                                "value.__neverDisplayed": true
+                                            }
+                                        }
+                                    }
                                 }
                             }
                         },
@@ -129,7 +138,16 @@
                             "title": "None",
                             "properties": {
                                 "type": {
-                                    "const": "NONE"
+                                    "enum": ["NONE", ""],
+                                    "default": "NONE",
+                                    "$comment": "\"\" is the None value stored by schemas before 1.2.3: accepted so existing configurations stay valid. Hidden from the form.",
+                                    "gioConfig": {
+                                        "displayIf": {
+                                            "$eq": {
+                                                "value.__neverDisplayed": true
+                                            }
+                                        }
+                                    }
                                 }
                             }
                         },
