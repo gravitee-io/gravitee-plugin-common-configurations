@@ -1,3 +1,10 @@
+## [1.5.2](https://github.com/gravitee-io/gravitee-plugin-common-configurations/compare/1.5.1...1.5.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* **ssl:** accept an empty type for a "None" trust store or key store ([9b744f1](https://github.com/gravitee-io/gravitee-plugin-common-configurations/commit/9b744f19c88a7e2ea30d9dab530eba518ec2e559))
+
 ## [1.5.1](https://github.com/gravitee-io/gravitee-plugin-common-configurations/compare/1.5.0...1.5.1) (2026-07-17)
 
 
